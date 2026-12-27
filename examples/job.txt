@@ -1,0 +1,5 @@
+We are hiring a Junior AI Developer. You will build machine learning
+features in Python, work with data analysis using pandas and numpy,
+and ship code with Git and GitHub. Good communication and problem
+solving skills are required. Python and machine learning are at the
+core of this role.

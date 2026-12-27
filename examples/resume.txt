@@ -1,0 +1,4 @@
+Ali Hasnain Raza — BS Artificial Intelligence student.
+Skills: Python, machine learning basics, Git, GitHub, SQL, HTML, CSS.
+Projects: AI PDF Chatbot, Sentiment Analyzer built with Python.
+Strong communication and teamwork; presented projects at university.
